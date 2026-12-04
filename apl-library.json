@@ -1,0 +1,20 @@
+{
+  "name": "reactivex",
+  "package": "reactivex",
+  "version": "1.0.0",
+  "title": "مكتبة reactivex — مكتبة reactivex للغة APL للغة APL",
+  "description": "مكتبة reactivex للغة APL. كلمات عربية للغة APL تلف حزمة reactivex.",
+  "entry": "reactivex_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "reactivex"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "reactivex"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-reactivex"
+}
