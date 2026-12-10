@@ -3,7 +3,7 @@
  "package": "reactivex",
  "version": "1.0.0",
  "title": "مكتبة reactivex للغة APL",
- "description": "مكتبة reactivex للغة APL. كلمات عربية للغة APL تلف حزمة reactivex.",
+ "description": "برمجة تفاعلية غير متزامنة بأسماء عربية: المراقبات والمشغّلات.",
  "entry": "reactivex_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
