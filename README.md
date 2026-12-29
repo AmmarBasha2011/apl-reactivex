@@ -1,3 +1,5 @@
+Last updated: 2026-12-04
+
 # مكتبة reactivex للغة APL
 
 مكتبة reactivex للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `reactivex`.
